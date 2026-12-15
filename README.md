@@ -1,5 +1,3 @@
-**QQ 交流群：826861025**
-
 # 你好，我是 edcfoshan
 
 > **GIS 工具开发者** · 专注测绘、国土与城乡规划行业的信息化工具开发
@@ -20,14 +18,29 @@
 - **坐标投影**：CGCS2000 · 西安 80 · 北京 54 · WGS84，高斯-克吕格 3°/6° 分带
 - **正在探索**：AI Agent × GIS —— 让大模型直接读懂并操作地理数据
 
-## 🗺️ 开源代表作
+## 🗺️ 开源项目
+
+### 🧰 桌面工具
 
 | 项目 | 一句话介绍 |
 |------|-----------|
 | [**polygon-txt**](https://github.com/edcfoshan/polygon-txt) ![Stars](https://img.shields.io/github/stars/edcfoshan/polygon-txt?style=flat&logo=github&color=F5C518) | 极思G界址点互转工具 — SHP/GDB 面要素与界址点 TXT 双向转换，无损往返，纯 Rust 无需 ArcPy |
-| [**ArcGISpro-baidu-amap-geocode-pyt**](https://github.com/edcfoshan/ArcGISpro-baidu-amap-geocode-pyt) ![Stars](https://img.shields.io/github/stars/edcfoshan/ArcGISpro-baidu-amap-geocode-pyt?style=flat&logo=github&color=F5C518) | 集成百度/高德 API 的 ArcGIS Pro 工具箱 — 地理编码、POI 搜索、行政区划边界、坐标系转换 |
-| [**arcgis-pro-addin-layout-agent**](https://github.com/edcfoshan/arcgis-pro-addin-layout-agent) ![Stars](https://img.shields.io/github/stars/edcfoshan/arcgis-pro-addin-layout-agent?style=flat&logo=github&color=F5C518) | 用结构化描述 + AI Agent 直接生成 ArcGIS Pro Add-In 的 DAML / C# 代码 |
+
+### 🧩 ArcGIS Pro 插件与工具箱
+
+| 项目 | 一句话介绍 |
+|------|-----------|
+| [**arcgis-pro-geocode-toolbox**](https://github.com/edcfoshan/arcgis-pro-geocode-toolbox) ![Stars](https://img.shields.io/github/stars/edcfoshan/arcgis-pro-geocode-toolbox?style=flat&logo=github&color=F5C518) | 集成百度/高德 API 的 ArcGIS Pro Python 工具箱 — 地理编码、POI 搜索、行政区划边界、坐标系转换 |
+| [**arcgis-pro-addin-layout-agent**](https://github.com/edcfoshan/arcgis-pro-addin-layout-agent) | 极思G Ribbon 设计器 — 拖出 ArcGIS Pro Ribbon 布局，免编译一键导出 `.esriAddInX` 安装包 |
 | [**gispro-planner-assistant**](https://github.com/edcfoshan/gispro-planner-assistant) | 面向城乡规划师的 ArcGIS Pro 加载项工作台 — 前期调研 · 影像底图 · 地图跳转 |
+
+### 🗃️ 数据管道与 AI 探索
+
+| 项目 | 一句话介绍 |
+|------|-----------|
+| [**poi-aoi-pipeline**](https://github.com/edcfoshan/poi-aoi-pipeline) | POI-AOI 双源定位与边界流水线 — 从机构清单到可审计的 POI/AOI 与 ArcGIS File Geodatabase |
+| [**dsh-geocatalog**](https://github.com/edcfoshan/dsh-geocatalog) | QGIS 风格的地理数据目录浏览器 — DSH 侧栏插件 + 独立网页服务，支持 GeoJSON / Shapefile / GeoPackage / PostGIS |
+| [**street-pano-workbench**](https://github.com/edcfoshan/street-pano-workbench) | 街景 AI 消除工作台 — 在 360° 全景图上框选区域，由通义万相 Wan 2.7 清理后按蒙版贴回 |
 
 ## ❤️ 赞助商
 
@@ -61,3 +74,5 @@
 如果这些工具对你有帮助，欢迎赞赏支持。赞赏完全自愿，感谢你的支持。
 
 <img src="./content/求赞赏-极思G-20261014.png" width="360" alt="支持极思G：微信赞赏与爱发电" />
+
+**QQ 交流群：826861025**
