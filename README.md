@@ -24,23 +24,23 @@
 
 | 项目 | 一句话介绍 |
 |------|-----------|
-| [**polygon-txt**](https://github.com/edcfoshan/polygon-txt) ![Stars](https://img.shields.io/github/stars/edcfoshan/polygon-txt?style=flat&logo=github&color=F5C518) · [官网](https://g1ser.top) | 极思G界址点互转工具 — SHP/GDB 面要素与界址点 TXT 双向转换，无损往返，纯 Rust 无需 ArcPy |
+| [**polygon-txt** ![Stars](https://img.shields.io/github/stars/edcfoshan/polygon-txt?style=flat&logo=github&color=F5C518)](https://github.com/edcfoshan/polygon-txt) · [官网](https://g1ser.top) | [极思G界址点互转工具 — SHP/GDB 面要素与界址点 TXT 双向转换，无损往返，纯 Rust 无需 ArcPy](https://github.com/edcfoshan/polygon-txt) |
 
 ### 🧩 ArcGIS Pro 插件与工具箱
 
 | 项目 | 一句话介绍 |
 |------|-----------|
-| [**arcgis-pro-geocode-toolbox**](https://github.com/edcfoshan/arcgis-pro-geocode-toolbox) ![Stars](https://img.shields.io/github/stars/edcfoshan/arcgis-pro-geocode-toolbox?style=flat&logo=github&color=F5C518) | 集成百度/高德 API 的 ArcGIS Pro Python 工具箱 — 地理编码、POI 搜索、行政区划边界、坐标系转换 |
-| [**arcgis-pro-addin-layout-agent**](https://github.com/edcfoshan/arcgis-pro-addin-layout-agent) | 极思G Ribbon 设计器 — 拖出 ArcGIS Pro Ribbon 布局，免编译一键导出 `.esriAddInX` 安装包 |
-| [**gispro-planner-assistant**](https://github.com/edcfoshan/gispro-planner-assistant) | 面向城乡规划师的 ArcGIS Pro 加载项工作台 — 前期调研 · 影像底图 · 地图跳转 |
+| [**arcgis-pro-geocode-toolbox** ![Stars](https://img.shields.io/github/stars/edcfoshan/arcgis-pro-geocode-toolbox?style=flat&logo=github&color=F5C518)](https://github.com/edcfoshan/arcgis-pro-geocode-toolbox) | [集成百度/高德 API 的 ArcGIS Pro Python 工具箱 — 地理编码、POI 搜索、行政区划边界、坐标系转换](https://github.com/edcfoshan/arcgis-pro-geocode-toolbox) |
+| [**arcgis-pro-addin-layout-agent**](https://github.com/edcfoshan/arcgis-pro-addin-layout-agent) | [极思G Ribbon 设计器 — 拖出 ArcGIS Pro Ribbon 布局，免编译一键导出 `.esriAddInX` 安装包](https://github.com/edcfoshan/arcgis-pro-addin-layout-agent) |
+| [**gispro-planner-assistant**](https://github.com/edcfoshan/gispro-planner-assistant) | [面向城乡规划师的 ArcGIS Pro 加载项工作台 — 前期调研 · 影像底图 · 地图跳转](https://github.com/edcfoshan/gispro-planner-assistant) |
 
 ### 🗃️ 数据管道与 AI 探索
 
 | 项目 | 一句话介绍 |
 |------|-----------|
-| [**poi-aoi-pipeline**](https://github.com/edcfoshan/poi-aoi-pipeline) | POI-AOI 双源定位与边界流水线 — 从机构清单到可审计的 POI/AOI 与 ArcGIS File Geodatabase |
-| [**dsh-geocatalog**](https://github.com/edcfoshan/dsh-geocatalog) | QGIS 风格的地理数据目录浏览器 — DSH 侧栏插件 + 独立网页服务，支持 GeoJSON / Shapefile / GeoPackage / PostGIS |
-| [**street-pano-workbench**](https://github.com/edcfoshan/street-pano-workbench) | 街景 AI 消除工作台 — 在 360° 全景图上框选区域，由通义万相 Wan 2.7 清理后按蒙版贴回 |
+| [**poi-aoi-pipeline**](https://github.com/edcfoshan/poi-aoi-pipeline) | [POI-AOI 双源定位与边界流水线 — 从机构清单到可审计的 POI/AOI 与 ArcGIS File Geodatabase](https://github.com/edcfoshan/poi-aoi-pipeline) |
+| [**dsh-geocatalog**](https://github.com/edcfoshan/dsh-geocatalog) | [QGIS 风格的地理数据目录浏览器 — DSH 侧栏插件 + 独立网页服务，支持 GeoJSON / Shapefile / GeoPackage / PostGIS](https://github.com/edcfoshan/dsh-geocatalog) |
+| [**street-pano-workbench**](https://github.com/edcfoshan/street-pano-workbench) | [街景 AI 消除工作台 — 在 360° 全景图上框选区域，由通义万相 Wan 2.7 清理后按蒙版贴回](https://github.com/edcfoshan/street-pano-workbench) |
 
 ## ❤️ 赞助商
 
